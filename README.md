@@ -1,60 +1,35 @@
 # Simple Calculator
 
-A beginner-friendly **Simple Calculator Web App** built using **HTML, CSS, and JavaScript**.  
-This project performs basic arithmetic operations with a clean and responsive user interface.
+A clean, professional calculator web app built with HTML, CSS, and JavaScript.
 
-## 🚀 Features
+## Repository
 
-- Add two numbers
-- Subtract two numbers
-- Multiply two numbers
-- Clear input fields and result
-- Simple and clean design
-- Beginner-friendly code structure
+https://github.com/Keera2361/Simple-Calculator
 
-## 🛠️ Technologies Used
+## Files
 
-- **HTML5** – Structure of the calculator  
-- **CSS3** – Styling and layout 
-- **JavaScript** – Calculator logic and functions 
+- `calculator.html` — main page and calculator layout
+- `calculator.css` — calculator styling and responsive design
+- `calculator.js` — calculator input handling and calculation logic
 
-## 📂 Project Structure
+## Features
 
-```bash
-Simple-Calculator/
-│── calculator.html
-│── calculator.css
-│── calculator.js
+- Professional calculator UI
+- Basic arithmetic operations: addition, subtraction, multiplication, division
+- Percent support
+- Backspace and clear functions
+- Double-zero (`00`) button support
+- Decimal entry
 
-📸 Preview
+## Usage
 
-A simple calculator page with:
+1. Open `calculator.html` in a browser.
+2. Click the calculator buttons to enter numbers and operations.
+3. Press `=` to evaluate the expression.
 
-Two number input boxes
-Buttons for +, -, ×
-Clear button ↩
-Result display area
+## Notes
 
-⚙️ How to Run
-Download or clone this repository:
+This is a static front-end project and does not require a server. Just open `calculator.html` locally to use it.
 
-git clone https://github.com/your-username/simple-calculator.git
-
-Open the project folder.
-Run calculator.html in your browser.
-
-💡 How It Works
-User enters two numbers.
-Click any operation button.
-JavaScript calculates the result instantly.
-Clear button resets all fields.
-
-🎯 Future Improvements
-Division feature
-Dark mode
-Keyboard support
-Better mobile responsiveness
-Calculation history
-
-🙌 Author
 Created by Keera
+

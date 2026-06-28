@@ -3,20 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple-Calculator</title>
+    <title>Professional Calculator</title>
     <link rel="stylesheet" href="calculator.css">
 </head>
 <body>
-    <div>
-        <h1>Simple Calculator</h1>
-        <input type="number" id="num1" placeholder="Enter first number">
-        <input type="number" id="num2" placeholder="Enter second number">
-        <button onclick="add()">+</button>
-        <button onclick="subtract()">-</button>
-        <button onclick="multiply()">×</button>
-        <button onclick="del()">↩</button>
-        <p id="result"></p>
+    <div class="calculator">
+        <div class="screen">
+            <div class="screen__history" id="history"></div>
+            <div class="screen__display" id="display">0</div>
+        </div>
+        <div class="keys">
+            <button class="key key--function" data-action="clear">AC</button>
+            <button class="key key--function" data-action="percent">%</button>
+            <button class="key key--function" data-action="backspace">⌫</button>
+            <button class="key key--operator" data-value="/">÷</button>
+            <button class="key" data-value="7">7</button>
+            <button class="key" data-value="8">8</button>
+            <button class="key" data-value="9">9</button>
+            <button class="key key--operator" data-value="*">×</button>
+            <button class="key" data-value="4">4</button>
+            <button class="key" data-value="5">5</button>
+            <button class="key" data-value="6">6</button>
+            <button class="key key--operator" data-value="-">−</button>
+            <button class="key" data-value="1">1</button>
+            <button class="key" data-value="2">2</button>
+            <button class="key" data-value="3">3</button>
+            <button class="key key--operator" data-value="+">+</button>
+            <button class="key key--wide" data-value="00">00</button>
+            <button class="key" data-value="0">0</button>
+            <button class="key" data-value=".">.</button>
+            <button class="key key--equals" data-action="calculate">=</button>
+        </div>
     </div>
+    <script src="calculator.js"></script>
 </body>
-<script src="calculator.js"></script>
 </html>
